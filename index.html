@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sai Nishant Pratapani | IIT Hyderabad</title>
+  <meta name="description" content="Sai Nishant Pratapani, undergraduate researcher in Civil Engineering at IIT Hyderabad. Uncertainty quantification for transportation: conformal prediction, physics-informed machine learning, traffic state estimation.">
+  <meta property="og:title" content="Sai Nishant Pratapani">
+  <meta property="og:description" content="Uncertainty quantification for transportation: conformal prediction, physics-informed ML, traffic state estimation.">
+  <meta property="og:image" content="assets/img/photo.jpg">
+  <link rel="icon" href="assets/img/photo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sai Nishant Pratapani",
+    "jobTitle": "Undergraduate Researcher",
+    "affiliation": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Hyderabad" },
+    "url": "https://sainishant0203.github.io/",
+    "image": "https://sainishant0203.github.io/assets/img/photo.jpg",
+    "knowsAbout": ["Uncertainty quantification", "Conformal prediction", "Traffic flow theory", "Physics-informed machine learning", "Vision-language models"],
+    "sameAs": ["https://github.com/SaiNishant0203", "https://www.linkedin.com/in/sainishantpratapani"]
+  }
+  </script>
+  <script>try { if (localStorage.getItem("theme") === "dark") document.documentElement.dataset.theme = "dark"; } catch (e) {}</script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="bar">
+      <a class="brand" href="#top" id="brand"></a>
+      <nav class="nav" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#research">Research</a>
+        <a href="#news">News</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="mode" id="theme-btn" type="button"><span class="t-light">Dark</span><span class="t-dark">Light</span></button>
+    </div>
+  </header>
+
+  <main class="page" id="top">
+    <section class="hero">
+      <img class="photo" id="photo" alt="" width="480" height="480">
+      <div class="who">
+        <h1 id="name"></h1>
+        <p class="title" id="title"></p>
+        <p class="links" id="links"></p>
+        <p class="inst"><strong id="inst"></strong><br><span id="degree"></span></p>
+      </div>
+      <figure class="sim" id="sim">
+        <canvas id="ring" role="img" aria-label="Simulation of a phantom traffic jam on a ring road, with a time-space diagram"></canvas>
+        <figcaption><strong>Phantom traffic jam.</strong> Twenty-two simulated drivers on a 230 m ring road (Intelligent Driver Model, after Sugiyama et al., 2008). Red marks stopped vehicles. No one causes the jam, yet it travels backwards against traffic, visible as bands in the time-space diagram. <button type="button" id="brake">Make a driver brake</button></figcaption>
+      </figure>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <div class="prose" id="about-text"></div>
+      <div class="two">
+        <div>
+          <h3>Research interests</h3>
+          <ul class="list" id="interests"></ul>
+        </div>
+        <div>
+          <h3>Education</h3>
+          <p class="edu"><strong>Indian Institute of Technology Hyderabad</strong><br>B.Tech in Civil Engineering, 2023 to 2027 (expected)<br><span class="muted">CGPA 8.30/10. Coursework: Machine Learning and Scientific Computing, Mathematical Methods, Probability and Statistics, Traffic Engineering and Planning.</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <div id="pubs"></div>
+    </section>
+
+    <section id="research">
+      <h2>Research projects</h2>
+      <ol class="entries" id="research-list"></ol>
+    </section>
+
+    <section id="news">
+      <h2>Recent activity</h2>
+      <ol class="timeline" id="news-list"></ol>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div id="exp-list"></div>
+    </section>
+
+    <section id="honours">
+      <h2>Honours and positions of responsibility</h2>
+      <div class="two">
+        <div><h3>Honours</h3><ol class="dated" id="honours-list"></ol></div>
+        <div><h3>Positions of responsibility</h3><ol class="dated" id="positions-list"></ol></div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="prose" id="contact-body"></div>
+    </section>
+
+    <footer class="foot">
+      <span id="foot-name"></span>
+      <span>Last updated <span id="updated"></span></span>
+    </footer>
+  </main>
+
+  <dialog class="lightbox" id="lightbox" aria-label="Figure">
+    <form method="dialog"><button class="close">Close</button></form>
+    <img id="lightbox-img" alt="">
+    <p id="lightbox-cap"></p>
+  </dialog>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+  <script src="ring.js"></script>
+</body>
+</html>
