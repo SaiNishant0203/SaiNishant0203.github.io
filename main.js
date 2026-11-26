@@ -128,7 +128,9 @@
   document.addEventListener("click", (e) => {
     const f = e.target.closest(".thumb");
     if (f && lb.showModal) {
-      $("lightbox-img").src = f.dataset.src; $("lightbox-img").alt = f.querySelector("img").alt;
+      // The full-size image is created only when a figure is opened, so the page never holds an empty <img>.
+      const img = new Image(); img.src = f.dataset.src; img.alt = f.querySelector("img").alt;
+      $("lightbox-fig").replaceChildren(img);
       $("lightbox-cap").textContent = f.dataset.cap; lb.showModal();
     } else if (e.target === lb) lb.close();
   });
